@@ -1,0 +1,16 @@
+[
+  { "sku": "EL-HP-001", "name": "Wireless Noise-Cancelling Headphones", "description": "Over-ear Bluetooth headphones with 30-hour battery life.", "category": "Electronics", "price": 129.99, "stock": 40 },
+  { "sku": "EL-KB-002", "name": "Mechanical Keyboard", "description": "Hot-swappable 75% keyboard with tactile switches.", "category": "Electronics", "price": 89.50, "stock": 25 },
+  { "sku": "EL-MS-003", "name": "Ergonomic Wireless Mouse", "description": "Vertical mouse that reduces wrist strain.", "category": "Electronics", "price": 39.00, "stock": 60 },
+  { "sku": "EL-WC-004", "name": "1080p Webcam", "description": "Full HD webcam with built-in privacy shutter.", "category": "Electronics", "price": 54.90, "stock": 3 },
+  { "sku": "HM-LP-010", "name": "Ceramic Desk Lamp", "description": "Warm dimmable LED lamp with a ceramic base.", "category": "Home", "price": 42.00, "stock": 18 },
+  { "sku": "HM-MG-011", "name": "Stoneware Coffee Mug Set", "description": "Set of four 350 ml hand-glazed mugs.", "category": "Home", "price": 28.75, "stock": 50 },
+  { "sku": "HM-BL-012", "name": "Wool Throw Blanket", "description": "Soft merino wool blanket, 130 x 180 cm.", "category": "Home", "price": 74.00, "stock": 0 },
+  { "sku": "BK-JV-020", "name": "Effective Java (3rd Edition)", "description": "Joshua Bloch's guide to writing robust Java.", "category": "Books", "price": 47.99, "stock": 30 },
+  { "sku": "BK-DD-021", "name": "Designing Data-Intensive Applications", "description": "Martin Kleppmann on reliable, scalable systems.", "category": "Books", "price": 55.00, "stock": 22 },
+  { "sku": "BK-CC-022", "name": "Clean Architecture", "description": "Robert C. Martin on software structure and design.", "category": "Books", "price": 34.99, "stock": 4 },
+  { "sku": "FT-YM-030", "name": "Non-Slip Yoga Mat", "description": "6 mm cushioned mat with alignment markers.", "category": "Fitness", "price": 31.00, "stock": 45 },
+  { "sku": "FT-DB-031", "name": "Adjustable Dumbbell (20 kg)", "description": "Quick-change dumbbell, 2-20 kg.", "category": "Fitness", "price": 149.00, "stock": 8 },
+  { "sku": "OF-NB-040", "name": "Dot-Grid Notebook (3-pack)", "description": "A5 dot-grid notebooks, 120 gsm paper.", "category": "Office", "price": 18.40, "stock": 100 },
+  { "sku": "OF-DK-041", "name": "Standing Desk Converter", "description": "Height-adjustable desktop riser.", "category": "Office", "price": 219.00, "stock": 6 }
+]

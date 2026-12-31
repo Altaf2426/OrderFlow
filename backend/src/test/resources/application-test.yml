@@ -1,0 +1,11 @@
+spring:
+  datasource:
+    url: ${TEST_DB_URL:jdbc:postgresql://localhost:5432/orderflow_test}
+    username: ${DB_USERNAME:orderflow}
+    password: ${DB_PASSWORD:orderflow}
+orderflow:
+  seed:
+    enabled: false
+  reservation:
+    ttl-minutes: 30
+    sweep-interval-ms: 3600000   # background sweep must not interfere with tests; tests call the job directly
